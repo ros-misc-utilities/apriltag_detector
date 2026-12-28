@@ -75,7 +75,7 @@ add_executable(${PROJECT_NAME}_node src/node.cpp)
 target_link_libraries(${PROJECT_NAME}_node ${PROJECT_NAME})
 
 ament_export_targets(${PROJECT_NAME}_export HAS_LIBRARY_TARGET)
-ament_export_dependencies(sensor_msgs apriltag_msgs)
+ament_export_dependencies(rclcpp rclcpp_components image_transport cv_bridge sensor_msgs apriltag_msgs)
 
 
 # the node must go into the paroject specific lib directory or else
