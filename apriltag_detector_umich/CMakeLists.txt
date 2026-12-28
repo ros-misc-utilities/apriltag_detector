@@ -57,8 +57,7 @@ add_library(${PROJECT_NAME} SHARED src/detector_impl.cpp src/detector.cpp)
 target_link_libraries(${PROJECT_NAME} ${ament_dependencies})
 
 target_include_directories(
-  ${PROJECT_NAME} PUBLIC $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
-  $<INSTALL_INTERFACE:include>)
+  ${PROJECT_NAME} PRIVATE $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>)
 
 ament_export_targets(${PROJECT_NAME}_export HAS_LIBRARY_TARGET)
 ament_export_libraries(${PROJECT_NAME})
